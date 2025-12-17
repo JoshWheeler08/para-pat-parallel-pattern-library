@@ -1,0 +1,254 @@
+Chunk size 10 test
+
+
+--- MEAN TIMES [Granularity = 128]---
+Sequential time = 0.801883
+Farm time = 0.142318
+Pipeline time = 0.402339
+Pipeline with farms time = 0.144497
+Farm with pipeline time = 0.272492
+Farm with pipeline with farm time = 0.440300
+
+
+
+--- MEAN TIMES [Granularity = 256]---
+Sequential time = 2.263368
+Farm time = 0.400438
+Pipeline time = 1.464542
+Pipeline with farms time = 0.389476
+Farm with pipeline time = 1.147143
+Farm with pipeline with farm time = 0.825638
+
+
+
+--- MEAN TIMES [Granularity = 512]---
+Sequential time = 7.555414
+Farm time = 1.337950
+Pipeline time = 6.020225
+Pipeline with farms time = 1.282647
+Farm with pipeline time = 5.026264
+Farm with pipeline with farm time = 1.782951
+
+
+
+--- MEAN TIMES [Granularity = 1024]---
+Sequential time = 27.836454
+Farm time = 4.972338
+Pipeline time = 24.858661
+Pipeline with farms time = 4.816357
+Farm with pipeline time = 18.135337
+Farm with pipeline with farm time = 6.798750
+
+
+
+--- MEAN TIMES [Granularity = 1200]---
+Sequential time = 36.660301
+Farm time = 6.522066
+Pipeline time = 32.914273
+Pipeline with farms time = 6.582950
+Farm with pipeline time = 30.888674
+Farm with pipeline with farm time = 8.974270
+
+Chunk size 15 test
+
+
+--- MEAN TIMES [Granularity = 128]---
+Sequential time = 0.788328
+Farm time = 0.107002
+Pipeline time = 0.405444
+Pipeline with farms time = 0.144444
+Farm with pipeline time = 0.285230
+Farm with pipeline with farm time = 0.309464
+
+
+
+--- MEAN TIMES [Granularity = 256]---
+Sequential time = 2.288407
+Farm time = 0.297697
+Pipeline time = 1.488841
+Pipeline with farms time = 0.488099
+Farm with pipeline time = 1.210318
+Farm with pipeline with farm time = 0.756410
+
+
+
+--- MEAN TIMES [Granularity = 512]---
+Sequential time = 7.580613
+Farm time = 0.954539
+Pipeline time = 6.006909
+Pipeline with farms time = 1.310225
+Farm with pipeline time = 5.402515
+Farm with pipeline with farm time = 1.858658
+
+
+
+--- MEAN TIMES [Granularity = 1024]---
+Sequential time = 27.690634
+Farm time = 3.490281
+Pipeline time = 24.784060
+Pipeline with farms time = 4.877590
+Farm with pipeline time = 25.173468
+Farm with pipeline with farm time = 6.758545
+
+
+
+--- MEAN TIMES [Granularity = 1200]---
+Sequential time = 36.327249
+Farm time = 4.570624
+Pipeline time = 32.704852
+Pipeline with farms time = 6.358313
+Farm with pipeline time = 29.897315
+Farm with pipeline with farm time = 8.367129
+
+Chunk size 20 test
+
+
+--- MEAN TIMES [Granularity = 128]---
+Sequential time = 0.777961
+Farm time = 0.157310
+Pipeline time = 0.398537
+Pipeline with farms time = 0.154145
+Farm with pipeline time = 0.311561
+Farm with pipeline with farm time = 0.461436
+
+
+
+--- MEAN TIMES [Granularity = 256]---
+Sequential time = 2.252386
+Farm time = 0.460171
+Pipeline time = 1.457029
+Pipeline with farms time = 0.403269
+Farm with pipeline time = 1.229694
+Farm with pipeline with farm time = 0.730811
+
+
+
+--- MEAN TIMES [Granularity = 512]---
+Sequential time = 7.387348
+Farm time = 1.524908
+Pipeline time = 5.847077
+Pipeline with farms time = 1.342551
+Farm with pipeline time = 4.658464
+Farm with pipeline with farm time = 1.874676
+
+
+
+--- MEAN TIMES [Granularity = 1024]---
+Sequential time = 27.307267
+Farm time = 5.799140
+Pipeline time = 24.597172
+Pipeline with farms time = 4.799403
+Farm with pipeline time = 19.394812
+Farm with pipeline with farm time = 6.653051
+
+
+
+--- MEAN TIMES [Granularity = 1200]---
+Sequential time = 35.664724
+Farm time = 7.450176
+Pipeline time = 32.149195
+Pipeline with farms time = 6.433433
+Farm with pipeline time = 30.619841
+Farm with pipeline with farm time = 8.688215
+
+Chunk size 25 test
+
+
+--- MEAN TIMES [Granularity = 128]---
+Sequential time = 0.772393
+Farm time = 0.195257
+Pipeline time = 0.397455
+Pipeline with farms time = 0.151952
+Farm with pipeline time = 0.256283
+Farm with pipeline with farm time = 0.459590
+
+
+
+--- MEAN TIMES [Granularity = 256]---
+Sequential time = 2.254759
+Farm time = 0.576565
+Pipeline time = 1.451662
+Pipeline with farms time = 0.392397
+Farm with pipeline time = 1.156206
+Farm with pipeline with farm time = 0.808909
+
+
+
+--- MEAN TIMES [Granularity = 512]---
+Sequential time = 7.501232
+Farm time = 1.930255
+Pipeline time = 5.953533
+Pipeline with farms time = 1.299355
+Farm with pipeline time = 4.454947
+Farm with pipeline with farm time = 1.984308
+
+
+
+--- MEAN TIMES [Granularity = 1024]---
+Sequential time = 27.400936
+Farm time = 7.096951
+Pipeline time = 24.534129
+Pipeline with farms time = 4.957983
+Farm with pipeline time = 13.872108
+Farm with pipeline with farm time = 6.520965
+
+
+
+--- MEAN TIMES [Granularity = 1200]---
+Sequential time = 35.741477
+Farm time = 9.351988
+Pipeline time = 32.331824
+Pipeline with farms time = 6.454558
+Farm with pipeline time = 21.380919
+Farm with pipeline with farm time = 8.874703
+
+Chunk size 30 test
+
+
+--- MEAN TIMES [Granularity = 128]---
+Sequential time = 0.787585
+Farm time = 0.094942
+Pipeline time = 0.409095
+Pipeline with farms time = 0.162650
+Farm with pipeline time = 0.365008
+Farm with pipeline with farm time = 0.436116
+
+
+
+--- MEAN TIMES [Granularity = 256]---
+Sequential time = 2.292538
+Farm time = 0.233871
+Pipeline time = 1.484743
+Pipeline with farms time = 0.414183
+Farm with pipeline time = 1.204233
+Farm with pipeline with farm time = 0.646088
+
+
+
+--- MEAN TIMES [Granularity = 512]---
+Sequential time = 7.598520
+Farm time = 0.766495
+Pipeline time = 6.009904
+Pipeline with farms time = 1.338940
+Farm with pipeline time = 6.088246
+Farm with pipeline with farm time = 1.923438
+
+
+
+--- MEAN TIMES [Granularity = 1024]---
+Sequential time = 28.220609
+Farm time = 2.866253
+Pipeline time = 24.898247
+Pipeline with farms time = 4.945227
+Farm with pipeline time = 25.099347
+Farm with pipeline with farm time = 6.781144
+
+
+
+--- MEAN TIMES [Granularity = 1200]---
+Sequential time = 36.584726
+Farm time = 3.740541
+Pipeline time = 33.070581
+Pipeline with farms time = 6.761956
+Farm with pipeline time = 33.155842
+Farm with pipeline with farm time = 9.111697

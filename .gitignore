@@ -1,0 +1,41 @@
+# Compiled Object files
+*.o
+*.obj
+
+# Executables
+tests
+example
+convolution
+
+# Core dumps
+core
+core.*
+
+# Output files
+*.txt
+*.out
+*.log
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Valgrind output
+*.valgrind
+
+# Backup files
+*~
+*.bak
+*.swp
+
+# IDE
+.vscode/
+.idea/
+
+# Keep result files in Scripts directory but ignore other txt files
+!Scripts/*.txt

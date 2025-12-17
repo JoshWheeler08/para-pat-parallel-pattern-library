@@ -1,0 +1,196 @@
+rm -rf *.o tests example convolution *~
+clang -Wall -Wextra -g -O0 -c tests.c
+clang -Wall -Wextra -g -O0 -c para-pat.c
+clang -Wall -Wextra -g -O0 -c Queue.c
+clang -Wall -Wextra -g -O0 -c ListNode.c
+clang -o tests tests.o para-pat.o Queue.o ListNode.o -pthread
+clang -Wall -Wextra -g -O0 -c example.c
+clang -o example example.o para-pat.o Queue.o ListNode.o -pthread
+clang -Wall -Wextra -g -O0 -c convolution.c
+clang -o convolution convolution.o para-pat.o Queue.o ListNode.o -pthread -lpng
+Core /sys/devices/system/cpu/cpu1/online on
+Core /sys/devices/system/cpu/cpu2/online on
+Core /sys/devices/system/cpu/cpu3/online on
+Core /sys/devices/system/cpu/cpu4/online on
+Core /sys/devices/system/cpu/cpu5/online on
+Core /sys/devices/system/cpu/cpu6/online on
+Core /sys/devices/system/cpu/cpu7/online on
+Cores to turn off : 1
+Core /sys/devices/system/cpu/cpu1/online off
+Cores off for test = 1
+
+
+--- MEAN TIMES [Granularity = 128]---
+Sequential time = 0.639757
+Farm time = 0.144769
+Pipeline time = 0.344804
+Pipeline with farms time = 0.169231
+Farm with pipeline time = 0.372841
+Farm with pipeline with farm time = 0.189341
+
+
+
+--- MEAN TIMES [Granularity = 256]---
+Sequential time = 2.128359
+Farm time = 0.493755
+Pipeline time = 1.400191
+Pipeline with farms time = 0.488835
+Farm with pipeline time = 1.239901
+Farm with pipeline with farm time = 0.509245
+
+
+
+--- MEAN TIMES [Granularity = 512]---
+Sequential time = 6.632901
+Farm time = 1.739508
+Pipeline time = 5.530976
+Pipeline with farms time = 2.578749
+Farm with pipeline time = 6.189993
+Farm with pipeline with farm time = 2.701431
+
+
+
+--- MEAN TIMES [Granularity = 1024]---
+Sequential time = 27.276231
+Farm time = 10.597816
+Pipeline time = 25.875640
+Pipeline with farms time = 10.488427
+Farm with pipeline time = 25.997852
+Farm with pipeline with farm time = 12.338154
+
+
+
+--- MEAN TIMES [Granularity = 1200]---
+Sequential time = 34.853863
+Farm time = 14.350410
+Pipeline time = 34.185185
+Pipeline with farms time = 14.169189
+Farm with pipeline time = 33.304496
+Farm with pipeline with farm time = 14.460924
+
+Core /sys/devices/system/cpu/cpu1/online on
+Core /sys/devices/system/cpu/cpu2/online on
+Core /sys/devices/system/cpu/cpu3/online on
+Core /sys/devices/system/cpu/cpu4/online on
+Core /sys/devices/system/cpu/cpu5/online on
+Core /sys/devices/system/cpu/cpu6/online on
+Core /sys/devices/system/cpu/cpu7/online on
+Cores to turn off : 3
+Core /sys/devices/system/cpu/cpu1/online off
+Core /sys/devices/system/cpu/cpu2/online off
+Core /sys/devices/system/cpu/cpu3/online off
+Cores off for test = 3
+
+
+--- MEAN TIMES [Granularity = 128]---
+Sequential time = 0.649112
+Farm time = 0.180996
+Pipeline time = 0.442784
+Pipeline with farms time = 0.212942
+Farm with pipeline time = 0.479500
+Farm with pipeline with farm time = 0.270169
+
+
+
+--- MEAN TIMES [Granularity = 256]---
+Sequential time = 2.152924
+Farm time = 0.717496
+Pipeline time = 1.691677
+Pipeline with farms time = 0.714758
+Farm with pipeline time = 1.712103
+Farm with pipeline with farm time = 0.766365
+
+
+
+--- MEAN TIMES [Granularity = 512]---
+Sequential time = 7.206477
+Farm time = 2.774837
+Pipeline time = 6.249363
+Pipeline with farms time = 2.759158
+Farm with pipeline time = 6.273674
+Farm with pipeline with farm time = 3.195984
+
+
+
+--- MEAN TIMES [Granularity = 1024]---
+Sequential time = 27.634429
+Farm time = 10.504214
+Pipeline time = 28.336232
+Pipeline with farms time = 10.577588
+Farm with pipeline time = 24.318832
+Farm with pipeline with farm time = 14.681924
+
+
+
+--- MEAN TIMES [Granularity = 1200]---
+Sequential time = 38.594661
+Farm time = 13.886116
+Pipeline time = 31.680764
+Pipeline with farms time = 13.863003
+Farm with pipeline time = 34.143716
+Farm with pipeline with farm time = 13.567090
+
+Core /sys/devices/system/cpu/cpu1/online on
+Core /sys/devices/system/cpu/cpu2/online on
+Core /sys/devices/system/cpu/cpu3/online on
+Core /sys/devices/system/cpu/cpu4/online on
+Core /sys/devices/system/cpu/cpu5/online on
+Core /sys/devices/system/cpu/cpu6/online on
+Core /sys/devices/system/cpu/cpu7/online on
+Cores to turn off : 5
+Core /sys/devices/system/cpu/cpu1/online off
+Core /sys/devices/system/cpu/cpu2/online off
+Core /sys/devices/system/cpu/cpu3/online off
+Core /sys/devices/system/cpu/cpu4/online off
+Core /sys/devices/system/cpu/cpu5/online off
+Cores off for test = 5
+
+
+--- MEAN TIMES [Granularity = 128]---
+Sequential time = 0.764283
+Farm time = 0.219871
+Pipeline time = 0.385307
+Pipeline with farms time = 0.240320
+Farm with pipeline time = 0.434332
+Farm with pipeline with farm time = 0.320394
+
+
+
+--- MEAN TIMES [Granularity = 256]---
+Sequential time = 2.450601
+Farm time = 0.697231
+Pipeline time = 1.627202
+Pipeline with farms time = 0.832240
+Farm with pipeline time = 1.750986
+Farm with pipeline with farm time = 0.877171
+
+
+
+--- MEAN TIMES [Granularity = 512]---
+Sequential time = 8.284040
+Farm time = 2.457662
+Pipeline time = 6.076016
+Pipeline with farms time = 3.273026
+Farm with pipeline time = 6.143302
+Farm with pipeline with farm time = 3.263722
+
+
+
+--- MEAN TIMES [Granularity = 1024]---
+Sequential time = 27.143584
+Farm time = 12.200468
+Pipeline time = 25.796827
+Pipeline with farms time = 12.219731
+Farm with pipeline time = 25.599923
+Farm with pipeline with farm time = 12.292372
+
+
+
+--- MEAN TIMES [Granularity = 1200]---
+Sequential time = 34.360562
+Farm time = 16.133998
+Pipeline time = 31.676144
+Pipeline with farms time = 16.011412
+Farm with pipeline time = 32.072054
+Farm with pipeline with farm time = 16.137877
+

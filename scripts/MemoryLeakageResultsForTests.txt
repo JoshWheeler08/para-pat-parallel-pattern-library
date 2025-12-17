@@ -1,0 +1,35 @@
+==258561== Memcheck, a memory error detector
+==258561== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==258561== Using Valgrind-3.17.0 and LibVEX; rerun with -h for copyright info
+==258561== Command: ./tests
+==258561== 
+The elapsed time for [testFarmSkeleton] is 0.134298 seconds
+The elapsed time for [testFarmSkeletonSingleQueue] is 0.004813 seconds
+The elapsed time for [testFarmSkeletonSequentialAlternative] is 0.001783 seconds
+The elapsed time for [testPipelineSkeleton] is 0.048384 seconds
+The elapsed time for [testPipelineSkeletonWithFarm] is 0.752598 seconds
+The elapsed time for [testPipelineSkeletonSequentialAlternative] is 0.001467 seconds
+The elapsed time for [testPipelineSkeletonWithFarmBeginning] is 1.055945 seconds
+The elapsed time for [testPipelineSkeletonWithFarmEnd] is 0.030785 seconds
+The elapsed time for [testPipelineSkeletonWithTwoFarms] is 0.591946 seconds
+The elapsed time for [testPipelineSkeletonAllFarms] is 2.194569 seconds
+The elapsed time for [testFarmWithPipeline] is 1.007976 seconds
+The elapsed time for [testFarmWithPipelineSingleQueue] is 3.027372 seconds
+The elapsed time for [testFarmWithPipelineWithFarm] is 4.187941 seconds
+The elapsed time for [testPipelineFarmPipeline] is 4.705322 seconds
+
+Tests complete: 14 / 14 tests successful.
+----------------
+
+END OF TESTING
+Tests complete: 14 / 14 tests successful.
+----------------
+==258561== 
+==258561== HEAP SUMMARY:
+==258561==     in use at exit: 0 bytes in 0 blocks
+==258561==   total heap usage: 2,658 allocs, 2,658 frees, 117,808 bytes allocated
+==258561== 
+==258561== All heap blocks were freed -- no leaks are possible
+==258561== 
+==258561== For lists of detected and suppressed errors, rerun with: -s
+==258561== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
